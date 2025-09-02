@@ -1,0 +1,22 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "bulma": "^1.0.1",
+    "nuxt": "^3.12.3",
+    "three": "^0.166.1",
+    "vue": "^3.4.31"
+  },
+  "devDependencies": {
+    "@types/three": "^0.166.0",
+    "sass": "^1.77.8"
+  }
+}
